@@ -1,0 +1,66 @@
+/* hieroglyphs.css */
+body {
+    /* The almighty Papyrus, with fallbacks just in case */
+    font-family: 'Papyrus', 'Sackers Gothic Std', fantasy; 
+    color: #2b2b2b;
+    background-color: #f4edd8; /* Old parchment color */
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+    
+    /* THE QUIRK: The entire page is tilted. */
+    transform: rotate(1deg); 
+    
+    /* Changes the cursor to a crosshair to feel clinical/weird */
+    cursor: crosshair; 
+}
+
+h1 {
+    font-size: 2em;
+    font-weight: normal;
+    text-transform: lowercase; /* Forces everything to lowercase for an eerie vibe */
+    border-bottom: 1px dashed #7a7a7a;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.3em;
+    font-weight: normal;
+    font-style: italic;
+}
+
+p {
+    margin-bottom: 1.2em;
+}
+
+/* The Link Quirk */
+a {
+    color: #8b0000; /* Blood/rust red */
+    text-decoration: none;
+    border-bottom: 1px solid #8b0000;
+    transition: all 0.4s ease; /* Smooth animation setup */
+}
+
+a:hover {
+    /* When hovered, the letters stretch apart and the background goes dark */
+    letter-spacing: 3px; 
+    background-color: #2b2b2b;
+    color: #f4edd8;
+    border-bottom: none;
+}
+
+ul.archive {
+    list-style-type: circle;
+    padding-left: 20px;
+}
+
+ul.archive li {
+    margin-bottom: 15px;
+}
+
+.timestamp {
+    color: #555;
+    font-size: 0.8em;
+    opacity: 0.7;
+}
